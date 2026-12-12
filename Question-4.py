@@ -1,3 +1,4 @@
+#Looping(Patterns)-Pascal's Triangle Generator in Python
 import math
 rows = int(input())
 for n in range(rows):
